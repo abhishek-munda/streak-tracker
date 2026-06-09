@@ -39,16 +39,6 @@ Track daily habits with a single tap. Every day you show up, your streak grows. 
 
 ---
 
-## How to run locally
-
-Just open `index.html` in any browser. That's it.
-
-```
-double-click index.html
-```
-
----
-
 ## How to install as a phone app
 
 **Android (Chrome)**
